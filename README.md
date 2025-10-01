@@ -1,2 +1,1 @@
-# Data-Science-Resume
-📘 Bruno's resume | Data Science
+Visit [this link](https://drive.google.com/file/d/1ifQJ1gMj6dc_h6dJjlOu2v8styGFG13C/view) for my latest data science resume
